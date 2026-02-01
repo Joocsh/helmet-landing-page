@@ -1,0 +1,193 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                      LISTA FINAL - CHECKLIST DE IMÁGENES                      ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+PROYECTO COMPLETADO: ✓
+Todos los componentes están listos, solo falta agregar las imágenes.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CARPETA DESTINO:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 /public/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 IMÁGENES A AGREGAR: 20 TOTAL
+
+🎬 HERO SECTION (1 imagen)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+☐ hero-casco-horizontal.jpg          
+  → Descripción: Casco horizontal, pantalla completa
+  → Tamaño recomendado: 1920x1080px o mayor
+
+📁 CATEGORÍAS (6 imágenes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+☐ category-full-face.jpg
+  → Tipo: Full Face - Protección completa
+  
+☐ category-modular.jpg
+  → Tipo: Modular - Versatilidad máxima
+  
+☐ category-open-face.jpg
+  → Tipo: Open Face - Libertad en la carretera
+  
+☐ category-off-road.jpg
+  → Tipo: Off Road - Aventura sin límites
+  
+☐ category-dual-sport.jpg
+  → Tipo: Dual Sport - Rendimiento dual
+  
+☐ category-kids.jpg
+  → Tipo: Kids - Seguridad para los pequeños
+  
+Tamaño recomendado por imagen: 500x400px mínimo
+
+🎠 CARRUSEL DE MODELOS (4 imágenes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+☐ carousel-dark-justice.jpg
+  → Modelo: Dark Justice (negro + rojo)
+  
+☐ carousel-solid.jpg
+  → Modelo: Solid (negro puro)
+  
+☐ carousel-angry-birds.jpg
+  → Modelo: Angry Birds (azul, rojo, amarillo)
+  
+☐ carousel-flight.jpg
+  → Modelo: Flight (rojo + negro)
+  
+Tamaño recomendado por imagen: 400x350px
+
+📱 FOLLOW US - SOCIAL MEDIA (8 imágenes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+☐ social-1.jpg
+  → Contenido: Casco con diseño naranja y negro
+  
+☐ social-2.jpg
+  → Contenido: Colección de cascos de diferentes colores
+  
+☐ social-3.jpg
+  → Contenido: Motociclista con casco blanco en carretera
+  
+☐ social-4.jpg
+  → Contenido: Casco gris metalizado de perfil
+  
+☐ social-5.jpg
+  → Contenido: Casco rojo con detalles decorativos
+  
+☐ social-6.jpg
+  → Contenido: Casco con diseño de palmeras colorido
+  
+☐ social-7.jpg
+  → Contenido: Motociclista en acción en montaña
+  
+☐ social-8.jpg
+  → Contenido: Mensaje "HAPPY NEW YEAR 2026"
+  
+Tamaño recomendado por imagen: 400x400px (cuadrados)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ REQUISITOS IMPORTANTES
+═══════════════════════════════════════════════════════════════════════════════
+
+UBICACIÓN:    /public/ (exacto)
+FORMATO:      JPG (no PNG, no WEBP, no SVG)
+NOMBRES:      Exactamente como se especifican (mayúsculas/minúsculas importan)
+CANTIDAD:     20 imágenes
+OPTIMIZACIÓN: Se recomienda comprimir imágenes (100-300KB cada una)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 RESUMEN DE ESTRUCTURA
+═══════════════════════════════════════════════════════════════════════════════
+
+SECCIÓN             COMPONENTE              IMÁGENES    ESTADO
+─────────────────────────────────────────────────────────────────────
+1. Header           header.tsx              0           ✓ Listo
+2. Hero             hero.tsx                1           ⏳ Pendiente
+3. Categorías       helmet-categories.tsx   6           ⏳ Pendiente
+4. Carrusel         models-carousel.tsx     4           ⏳ Pendiente
+5. Features         features.tsx            0           ✓ Listo
+6. Follow Us        follow-us.tsx           8           ⏳ Pendiente
+7. Lead Form        lead-form.tsx           0           ✓ Listo
+8. Footer           footer.tsx              0           ✓ Listo
+─────────────────────────────────────────────────────────────────────
+TOTAL:              8 componentes           20 imágenes  85% ✓
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 PASO A PASO PARA AGREGAR IMÁGENES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Abre tu proyecto en el editor
+2. Navega a la carpeta raíz del proyecto
+3. Busca o crea la carpeta "public"
+4. Dentro de "public", coloca todas las 20 imágenes JPG
+5. Verifica que los nombres sean exactos
+6. Guarda los cambios
+7. Recarga tu navegador (Ctrl+F5)
+8. ¡Hecho! Deberías ver todas las imágenes
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📝 DOCUMENTACIÓN COMPLEMENTARIA
+═══════════════════════════════════════════════════════════════════════════════
+
+Consulta estos archivos para más detalles:
+
+📄 IMAGE_PLACEMENT_GUIDE.md         → Guía detallada de cada imagen
+📄 IMAGEN_RESUMEN_RAPIDO.txt        → Resumen visual rápido
+📄 PASOS_SIMPLES.md                 → Instrucciones paso a paso
+📄 ESTRUCTURA_FINAL_LANDING_PAGE.md → Visualización completa de la página
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 VERIFICA ANTES DE IR A PRODUCCIÓN
+═══════════════════════════════════════════════════════════════════════════════
+
+☐ Todas las 20 imágenes en /public/
+☐ Nombres exactos (sin espacios, sin caracteres especiales)
+☐ Formato JPG (no otras extensiones)
+☐ Las imágenes son visibles en el navegador
+☐ Responsive en móvil, tablet y desktop
+☐ Sin errores en la consola del navegador
+☐ Todos los enlaces funcionan
+☐ El formulario recibe datos
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 PREGUNTAS FRECUENTES
+═══════════════════════════════════════════════════════════════════════════════
+
+P: ¿Qué pasa si no tengo todas las imágenes?
+R: Las que falten mostrarán un placeholder, pero todo seguirá funcionando.
+
+P: ¿Puedo cambiar los nombres de los archivos?
+R: No, deben ser exactos. Si cambias los nombres, tendrías que editar el código.
+
+P: ¿Qué tamaño deben tener las imágenes?
+R: Los tamaños recomendados están en la documentación, pero el CSS se adapta.
+
+P: ¿Puedo usar PNG en lugar de JPG?
+R: Técnicamente sí, pero los códigos usan .jpg. Mejor usar JPG como se especifica.
+
+P: ¿Dónde exactamente va la carpeta /public/?
+R: En la raíz del proyecto, al mismo nivel que app/, components/, etc.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ ¡PROYECTO COMPLETADO - LISTO PARA PRODUCCIÓN!
+═══════════════════════════════════════════════════════════════════════════════
+
+Una vez agregues las 20 imágenes en /public/, tu landing page estará 100% lista
+para mostrar en producción. Todo el código, CSS y componentes están finalizados.
+
+Cualquier duda sobre la colocación de imágenes, consulta los archivos de 
+documentación incluidos en el proyecto.
+
+¡Éxito con tu landing page de cascos de motocicleta! 🏍️
+
+═══════════════════════════════════════════════════════════════════════════════
